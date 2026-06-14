@@ -1,6 +1,6 @@
 # 🐍 Snake in Haskell
 
-> terminal Snake game built as a gentle introduction to Haskell
+> A terminal Snake game built as a gentle introduction to Haskell
 
 This repository accompanies my YouTube series on building the classic Snake game in Haskell.
 
@@ -10,16 +10,32 @@ them disappear, I decided to finally make them public.
 The series starts around higher-order functions and gradually builds a complete terminal Snake game while introducing
 ideas such as:
 
-* Higher-order functions
+* Higher-Order Functions
 * Typeclasses
 * Functors
 * Monads
-* State
-* StateT
-* Rendering
-* Game control and logic
+* State Monad
+* State Transformer
+* Game Rendering and Control
 
-## Episodes
+## Running
+
+```bash
+stack run
+```
+
+or
+
+```bash
+cabal run
+```
+
+depending on your setup.
+
+## Playlist
+See the accompanying YouTube playlist: *(link coming soon)*
+
+### Episodes
 1. Snake Demo
 2. Snake Code
 3. Higher-Order Functions
@@ -37,27 +53,9 @@ ideas such as:
 15. Game Control II
 16. Game Control III
 
-## Running
-
-```bash
-stack run
-```
-
-or
-
-```bash
-cabal run
-```
-
-depending on your setup.
-
-## Playlist
-
-See the accompanying YouTube playlist:
-*(link coming soon)*
-
 ## Questions?
-If you have any questions, suggestions, corrections, or just want to talk about Haskell, feel free to get in touch at irfan@irfanali.org
+If you have any questions, suggestions, corrections, or just want to talk about Haskell, feel free to get in touch at:
+irfan@irfanali.org
 
 ## Why?
 Because I'd recorded these to teach Haskell by building things. And no snake deserves to spend eternity trapped on a hard drive.
