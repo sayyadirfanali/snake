@@ -33,7 +33,7 @@ cabal run
 depending on your setup.
 
 ## Playlist
-See the accompanying YouTube playlist: *(link coming soon)*
+See the accompanying YouTube playlist: https://www.youtube.com/watch?v=f-LsTFEGWBY&list=PLTC24Engi164
 
 ### Episodes
 1. Snake Demo
